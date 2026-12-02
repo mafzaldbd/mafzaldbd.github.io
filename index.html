@@ -521,6 +521,7 @@
         <span class="skill-pill">Bash</span>
         <span class="skill-pill">SQL</span>
         <span class="skill-pill">FastAPI</span>
+        <span class="skill-pill">pytest</span>
         <span class="skill-pill">PostgreSQL</span>
 
         <div class="skills-group-title">Systems</div>
@@ -611,9 +612,9 @@
   <div class="projects-grid">
 
     <a href="https://github.com/mafzaldbd/incident-tracker" target="_blank" class="proj-card">
-      <div class="proj-lang"><span class="lang-dot py"></span> Python · FastAPI · PostgreSQL · Docker · GitHub Actions · AWS ECR · Kubernetes</div>
+      <div class="proj-lang"><span class="lang-dot py"></span> Python · FastAPI · PostgreSQL · Docker · GitHub Actions · AWS ECR · Kubernetes · pytest</div>
       <div class="proj-name">Incident Tracker</div>
-      <div class="proj-desc">Monitoring backend inspired by ServiceNow. Servers, incidents, and incident logs are modeled in PostgreSQL and exposed through a FastAPI REST API. Scheduled health checks (APScheduler) create incidents automatically on failure. Containerized with Docker; a GitHub Actions pipeline builds the image and pushes it to Amazon ECR using OIDC. Deployed on Render, on AWS (EC2 and RDS) with Terraform, and on a local Kubernetes (kind) cluster.</div>
+      <div class="proj-desc">Monitoring backend inspired by ServiceNow. Servers, incidents, and incident logs are modeled in PostgreSQL and exposed through a FastAPI REST API. Scheduled health checks (APScheduler) create incidents automatically on failure. Containerized with Docker; a GitHub Actions pipeline runs a 26-test pytest suite, builds the image, and pushes it to Amazon ECR using OIDC. Deployed on Render, on AWS (EC2 and RDS) with Terraform, and on a local Kubernetes (kind) cluster.</div>
       <div class="proj-arrow">View on GitHub →</div>
     </a>
 
