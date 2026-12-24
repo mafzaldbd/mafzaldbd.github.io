@@ -139,7 +139,7 @@
       <p class="lede">Cloud and DevOps engineer with 3.5 years of AWS production support at Infosys: 99.9% uptime against the SLA and 500+ incidents handled. Since January I have built Terraform infrastructure, CI/CD pipelines, and monitoring from scratch.</p>
       <div class="actions">
         <a class="btn primary" href="#projects">See my projects</a>
-        <a class="btn ghost" href="Resume.pdf">Download resume</a>
+        <a class="btn ghost" href="Resume.pdf" download="Mohd_Afzal_Resume.pdf">Download resume</a>
       </div>
       <p class="facts"><strong>Noida, India.</strong> Available immediately. Open to relocation and remote work.</p>
     </div>
@@ -213,7 +213,8 @@
           <li>Reusable modules for the VPC, ECR, RDS, and EC2, plus an application load balancer with an Auto Scaling group that replaces a failed server on its own.</li>
           <li>Separate dev and prod settings, each with its own remote state in S3 and native state locking.</li>
           <li>The database sits in private subnets and accepts connections only from the web tier. Its password lives in Secrets Manager.</li>
-          <li>GitHub Actions checks every pull request with format, validate, TFLint, a Trivy security scan, and a plan. It signs in to AWS through OIDC with a read-only role, so no keys are stored.</li>
+          <li>GitHub Actions checks every pull request with format, validate, TFLint, a Trivy security scan, and a plan. It signs in to AWS through OIDC with a custom least-privilege read-only role, so no keys are stored.</li>
+          <li>Applying is a separate manual workflow behind an approval gate, using a different IAM role that only that environment can assume.</li>
           <li>A CloudFormation template for comparison with Terraform.</li>
         </ul>
         <p class="links"><a href="https://github.com/mafzaldbd/terraform-aws-vpc-ec2">GitHub repository</a></p>
@@ -230,7 +231,7 @@
         <ul>
           <li>A Python FastAPI service with a PostgreSQL schema for servers, incidents, and logs. Scheduled health checks open incidents automatically.</li>
           <li>28 pytest tests cover authentication, the API, and the health-check logic. They run in GitHub Actions and in a local Jenkins pipeline before every image build.</li>
-          <li>On merge, the image is pushed to Amazon ECR through OIDC. The app runs on Render, on AWS through Terraform, and on a local Kubernetes cluster.</li>
+          <li>On merge, the image is pushed to Amazon ECR with an immutable commit tag, through OIDC. The app runs on Render, on AWS through Terraform, and on a local Kubernetes cluster.</li>
           <li>Prometheus metrics and a Grafana dashboard show request rate, errors, and latency, with an alert rule on the error rate.</li>
         </ul>
         <p class="links"><a href="https://github.com/mafzaldbd/incident-tracker">GitHub repository</a><a href="https://incident-tracker-93cm.onrender.com/docs">Live API docs</a></p>
