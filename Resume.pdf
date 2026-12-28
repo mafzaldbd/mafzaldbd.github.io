@@ -1,138 +1,554 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ]
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 13 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.linkedin.com/in/mohd-afzal-2aa247208)
->> /Border [ 0 0 0 ] /Rect [ 229.2807 751.058 261.7887 761.378 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056linkedin\056com\057in\057mohd\055afzal\0552aa247208)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 229.2807 751.058 261.7887 761.378 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/mafzaldbd)
->> /Border [ 0 0 0 ] /Rect [ 268.8063 751.058 295.5695 761.378 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057mafzaldbd)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 268.8063 751.058 295.5695 761.378 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://mafzaldbd.github.io/)
->> /Border [ 0 0 0 ] /Rect [ 302.5871 751.058 334.1319 761.378 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057mafzaldbd\056github\056io\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 302.5871 751.058 334.1319 761.378 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.credly.com/users/mohd-afzal.d3f0987e/badges#credly)
->> /Border [ 0 0 0 ] /Rect [ 341.1495 751.058 365.9949 761.378 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056credly\056com\057users\057mohd\055afzal\056d3f0987e\057badges\043credly)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 341.1495 751.058 365.9949 761.378 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/mafzaldbd/incident-tracker)
->> /Border [ 0 0 0 ] /Rect [ 275.3718 366.798 303.0686 377.478 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057mafzaldbd\057incident\055tracker)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 275.3718 366.798 303.0686 377.478 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://incident-tracker-93cm.onrender.com/docs)
->> /Border [ 0 0 0 ] /Rect [ 310.331 366.798 352.8641 377.478 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057incident\055tracker\05593cm\056onrender\056com\057docs)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 310.331 366.798 352.8641 377.478 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://github.com/mafzaldbd/terraform-aws-vpc-ec2)
->> /Border [ 0 0 0 ] /Rect [ 297.604 260.298 325.3008 270.978 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057mafzaldbd\057terraform\055aws\055vpc\055ec2)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 297.604 260.298 325.3008 270.978 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.credly.com/users/mohd-afzal.d3f0987e/badges#credly)
->> /Border [ 0 0 0 ] /Rect [ 368.1644 88.39795 393.8765 99.07795 ] /Subtype /Link /Type /Annot
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056credly\056com\057users\057mohd\055afzal\056d3f0987e\057badges\043credly)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 368.1644 88.39795 393.8765 99.07795 ]
+/Subtype /Link
+/Type /Annot
 >>
 endobj
 12 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/Length 11395
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48.51969 787.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 20 Tf 23 TL 195.7881 0 Td (Mohd Afzal) Tj T* -195.7881 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 774.378 cm
+q
+BT 1 0 0 1 0 2.5 Tm 80.78211 0 Td 13 TL /F2 10.5 Tf .121569 .227451 .372549 rg (Cloud & DevOps Engineer | AWS, Terraform, Docker, CI/CD, Python) Tj T* -80.78211 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 772.378 cm
+Q
+q
+1 0 0 1 48.51969 761.378 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 8.6 Tf 11 TL 75.80661 0 Td (Noida, India \(open to relocation and remote\) | +91 89389 47066 | Mafzaldbd00@gmail.com) Tj T* -75.80661 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 750.378 cm
+q
+BT 1 0 0 1 0 2.4 Tm 180.761 0 Td 11 TL /F1 8.6 Tf .066667 .333333 .8 rg (LinkedIn) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (Portfolio) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (Credly) Tj T* -180.761 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 733.378 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.3 Tf 12.5 TL (SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 731.678 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 683.978 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 36.3 Tm /F1 8.9 Tf 11.3 TL (Cloud engineer with 3.5 years of experience monitoring and supporting enterprise AWS environments at Infosys, now moving) Tj T* (into DevOps. Automates monitoring and reporting with Python, provisions AWS infrastructure with reusable Terraform) Tj T* (modules, and ships containerized applications through GitHub Actions pipelines. Holds AWS Solutions Architect Associate,) Tj T* (AWS Developer Associate, and Azure AZ-104. Available for immediate joining.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 666.978 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.3 Tf 12.5 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 665.278 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 651.478 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (Cloud:) Tj /F1 8.9 Tf ( AWS \(EC2, S3, IAM, VPC, RDS, ECR, ALB, Auto Scaling, Secrets Manager, Lambda, CloudWatch\), Azure \(AZ-104\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 628.878 cm
+q
+BT 1 0 0 1 0 13.7 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (IaC and CI/CD:) Tj /F1 8.9 Tf ( Terraform, CloudFormation, GitHub Actions \(OIDC\), Jenkins, Docker, Kubernetes \(local, kind\), Helm, Git,) Tj T* (TFLint, Trivy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 617.578 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (Scripting and Backend:) Tj /F1 8.9 Tf ( Python, Bash, PowerShell, SQL, FastAPI, PostgreSQL, pytest) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 606.278 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (Systems:) Tj /F1 8.9 Tf ( Linux, Windows Server, Active Directory, DNS, TCP/IP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 594.978 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (Monitoring and ITSM:) Tj /F1 8.9 Tf ( CloudWatch, Prometheus, Grafana, ServiceNow, incident management, SLA management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 577.978 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.3 Tf 12.5 TL (EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 576.278 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 562.478 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (System Engineer, Cloud Infrastructure and Application Support) Tj /F1 8.9 Tf ( | Infosys Limited, Chandigarh | Aug 2022 - Jan 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 560.478 cm
+Q
+q
+1 0 0 1 48.51969 537.878 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Monitored AWS services \(EC2, S3, IAM, CloudWatch\) for availability, performance, and security issues for an enterprise) Tj T* -0.5 0 Td (client, maintaining 99.9% uptime SLA compliance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 514.678 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Wrote Python scripts to automate recurring monitoring checks and shift reports, cutting manual reporting effort by about) Tj T* -0.5 0 Td (30%.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 491.478 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Handled 500+ incidents end to end in ServiceNow \(triage, troubleshooting, escalation, resolution\), reducing MTTR by 20%) Tj T* -0.5 0 Td (through clearer escalation paths.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 468.278 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Built CloudWatch-based health alerts, runbooks, and knowledge base articles that reduced repeat incidents and) Tj T* -0.5 0 Td (standardized troubleshooting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 445.078 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Monitored RDS and on-prem database health \(backups, query times, connection errors\) and passed findings to DBAs with) Tj T* -0.5 0 Td (evidence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 421.878 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Administered Windows Server and Active Directory \(health checks, user and permission management\) and automated) Tj T* -0.5 0 Td (Linux admin tasks with Bash.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 398.678 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Supported a HIPAA-compliant healthcare client, tracking scheduled jobs with Zeke and Tidal and keeping applications) Tj T* -0.5 0 Td (within SLA.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 381.678 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.3 Tf 12.5 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 379.978 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 366.178 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (Incident Tracker: Server Health Monitoring Backend) Tj /F1 8.9 Tf ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj 0 0 0 rg ( | ) Tj .066667 .333333 .8 rg (Live Demo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 342.778 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Built a monitoring backend inspired by ITSM tools like ServiceNow: servers, incidents, and logs in PostgreSQL behind a) Tj T* -0.5 0 Td (Python FastAPI REST API, with scheduled health checks \(APScheduler\) that create incidents automatically.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 319.578 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Wrote a pytest suite \(28 tests\) covering authentication, the API endpoints, and the health-check logic, run in GitHub Actions) Tj T* -0.5 0 Td (and Jenkins pipelines before every image build.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 296.378 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Containerized with Docker; on merge to main, GitHub Actions pushes the image to Amazon ECR with an immutable) Tj T* -0.5 0 Td (commit-SHA tag, using OIDC and a least-privilege IAM role \(no stored AWS keys\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 273.178 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Ran the app on a local Kubernetes \(kind\) cluster with Deployments, Services, probes, and Secrets; added Prometheus) Tj T* -0.5 0 Td (metrics and a Grafana dashboard \(request rate, errors, latency\) with an error-rate alert rule; also deployed on Render.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 259.678 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.3 TL /F2 8.9 Tf 0 0 0 rg (Terraform AWS Platform: Modules, Environments, and CI) Tj /F1 8.9 Tf ( | ) Tj .066667 .333333 .8 rg (GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 236.278 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Provisioned a VPC with public and private subnets across two availability zones, security groups, and EC2 using reusable) Tj T* -0.5 0 Td (Terraform modules, plus ECR and a private RDS PostgreSQL module.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 213.078 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Deployed the containerized Incident Tracker on EC2 from ECR, connected to the private RDS database, with credentials in) Tj T* -0.5 0 Td (AWS Secrets Manager and an instance IAM role \(no keys on the server\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 189.878 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Added an Application Load Balancer and an Auto Scaling group of two instances, and tested failover by terminating an) Tj T* -0.5 0 Td (instance while the app kept answering; also wrote a CloudFormation template for comparison.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 166.678 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Separated dev and prod with variable files and separate remote state keys in S3 \(encryption, versioning, native state) Tj T* -0.5 0 Td (locking\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 143.478 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Built GitHub Actions pipelines: fmt, validate, TFLint, a Trivy scan, and plan on every pull request through OIDC with a) Tj T* -0.5 0 Td (custom least-privilege read-only role, plus a manual apply workflow behind an approval gate using a separate role.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 126.478 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.3 Tf 12.5 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 124.778 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 99.67795 cm
+q
+BT 1 0 0 1 2 13.7 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 13.7 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (AWS Certified Solutions Architect - Associate | AWS Certified Developer - Associate | Microsoft Azure Administrator) Tj T* -0.5 0 Td (Associate \(AZ-104\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 87.77795 cm
+q
+BT 1 0 0 1 2 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+BT 1 0 0 1 11 2.4 Tm .5 0 Td 11.3 TL /F1 8.9 Tf 0 0 0 rg (Also: AWS Cloud Practitioner, Azure Fundamentals \(AZ-900\). All verifiable on ) Tj .066667 .333333 .8 rg (Credly) Tj 0 0 0 rg (.) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 70.77795 cm
+q
+.121569 .227451 .372549 rg
+BT 1 0 0 1 0 2.2 Tm /F2 10.3 Tf 12.5 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 69.07795 cm
+q
+.7 w
+1 J
+.121569 .227451 .372549 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 55.27795 cm
+q
+BT 1 0 0 1 2 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 2.4 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Bachelor of Computer Applications \(BCA\), Maharaja Agrasen Himalayan Garhwal University) Tj T* -0.5 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 43.37795 cm
+q
+BT 1 0 0 1 2 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 11 2.4 Tm /F1 8.9 Tf 11.3 TL .5 0 Td (Diploma in Computer Engineering, Jamia Millia Islamia, New Delhi) Tj T* -0.5 0 Td ET
+Q
+Q
+ 
+
+endstream
 endobj
 13 0 obj
 <<
-/PageMode /UseNone /Pages 15 0 R /Type /Catalog
+/F1 14 0 R
+/F2 15 0 R
 >>
 endobj
 14 0 obj
 <<
-/Author (Mohd Afzal) /CreationDate (D:20261224033542+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261224033542+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Resume) /Trapped /False
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 15 0 obj
 <<
-/Count 1 /Kids [ 12 0 R ] /Type /Pages
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 16 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3937
+/Author (Mohd Afzal)
+/CreationDate (D\07220261224033542\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261224033542\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Resume)
+/Trapped /False
 >>
-stream
-Gb!#^?$G$]&q/*0^e=D]>?M]?n+:0+=c&EtNbbW=DNA-I&s?(TKF3f=Q.$hiG<f'%*84h)2f<\3'8e&c\MJ<i%R>fWnAhg6pHll+ce3M\*9ObI^1:!:fjXI[2OV>Tm=g`efblWYcEK6<rB\3OmLSe*m^DIf]m>51SAU_22@hO6bM3kmkI,(]B@q(p#6VP%pY!Zb>5N-Cr5aMWD#PrSs-oQ#5CqL;`1O%EoK1#!N[Aq=?(-)d_Dn]^%HQ1+BfSqHmOq_lELe]dC:\;tdrcKsF1[tdlsM4$5UAVk(HW;bpD_!sd7QkpB_DZMI@)nE>\MBK8r!k!VS#!a)f.Y8DLC#CfDBfpU4Y2@CO"&?2`IW1Ia@g0gb-,fZjn'4He*fZRG@6h#H_;c8,PtNT/YCZng.qX-YakM(+Z7NTKF8g'epd*\-u@gDI:9=Dhf0KfH(H(ViPieb9\Nkq$XsfqTgYP12(t`4ICLYh]jIl>7^SV>2g*<q)G?*-0(G]UY"hLC\C!D**C6eaQQCoe'nI[;!\=c[_Froels#a-]9X)k?@+pW<0'5m'X)6I]tK"]klaS@("_m=:YZ)I2q'*"VL?C)\P%f0%e;4Vp!92c2[?W4>sOpllB^+ZQ1*4pYZ[%hS+g4#U/LB#>M\`F)_erfgE[O#4:RB1Ha*$[Yr3JVNK]Al($k7aO>2Xj#(Vi`4b*_0XYHNpPmNt7%Re[MI`fqN)hjT9sWHfKlec<=Qka17SnEkE\"PT6MtX:O-(qcAbN";,.5<:>J--ZFs8.V:Wa;E2G.EnnlV:VF(pb4AQP7^7"]>5"uF=\A*9-);KEN;`/>9\dRU]9$ss.3TU`pLU%4C4?s2'L[009N.Z-6Zd.3t$);f63R3o=MnQMu([:X-OZ]UUR]TF-Fi!lde>QoSfOI6H=o_(h&CDdL5Ag:fM-Xg9?YQ/t`VLpmZETmM9T[?98@J%aBe*6q$/SN#T!>Ch/6fHLhlrPJX^s`..*$U`,5^A4qQqt`b=4?^'K$Ab3?<k_>/>:g?s2J%%3mGsFKU>1kR?Jp`5s$t<?<JLFM/m)(H$_:a]+$Z6KD.m&%JKDd\A<(.:rk!DRg'g;]PcBSAM]Al(fkl\GZl6d06tK;<8K6P\=gEAVtn,<DghMgOZE72,^&_Gb8M5/KBAiT8>cnf5A0)BO)9!lC0P+`WA*(l^;3$N!]9<Mrp@i)l.MG_GUK4I)4@4`s,\dbNWeJ6m0T&sTY^,N:Cj(U+LGVnBeY$hU(]m.BXusN5euVC]78PZ1Jc1gSFam=NYP&aDU0co2)f<L'"&C![MAlpRJhBX?uNh:U['Ab1%@jDqr;9!PN*Ps[!G.^I(9E-'8t4:X;N]=^GjdM5co260rVSB%eA7QYVW8p6V?h+W%6;(j6Q02f:QDeGM"@#j,6ucGtd;Jq<YCrj[E2M;6<.sYJJtL'*KO8W*sP*T"%\1#&)kW5&(H5D/rLA_#kLKdWH#"qYd=g_o[D3-TBMreTau)o%r7qK\`6s(Pjc)YCgB3Lk(A-\[^?+<RaMs9@^hUY5KRurs6p^V9m85CV26#>d(+K860DC>aM"eG<DULp1aT[CZQ=4hf&6>=jfI;V!ZW7W<W`e_Z!c;hmY,OoMpJM9"I.+4[k'<a?)0splH(e5ti33k*&\@Xp;DDo<crh5fUlE#QnOG%fM[W']C>V\!T!!_0G[=W2.3=b.)RrMAJgQ,A8s9]V/jU%\(@S=99r\KhWVq+Rg^P<'s?$dG4Ge(Z,`A%9>sIbZIn)e;3Wg6ULSL.8)cL1$PfoG@ts8[u<+S$**NYfTl\KSa`;J35lLIa)&"nI%c_5!oJ1eRi7Z:L=PkU.q3Z3])tH3\(1?K5beP"itHJ*Q]+O9MdVOP"Jn"Y%.O_uC">nq<o=79ZCWKI/PIL9WPTn@'9@[USBl*Z2Ri?R"_bH<p&_T>OMAbbCr>;@WInl&:g$<',,27S)8r?s5$`+0JCfAXBKgY`Ci&>]=t"N[[2O7&KA_HK@.Z/5#W$ur*<qR'oRuUV">1'0iQV]D9oRu?p2.QbcUi6jlu\`!IgSt<:g8<HFLoku5X(7>74:Opp1+37Q>?Q]Di)hf7bgG#X.i-e<Q^t@Pr<#J)J?qsq-jXj">hYiS@os]gD<mU.COnO/c+eCc?#>=OWT1r;5jl4A&Xeck'Ng5k[cHF'\HfMaW<m1#uOD&^Ht4t)!5X<'miu!1/83c0fO;*Z;r^3^p"7so?8L+dk'#5Zh*GSBQT[Z_)R?5&(JPgnel4r*tatCKX>m[U]"M0<rXB3;Gf9;50AZ*F!3GBpQi6".U]((M0:OAF\j$AGE\U`[U.k(IlA7kCNT%4rii2cT3Sb3HbH<JVa]o.mg8.;,b\T,\T",EIAm[tHG1l*qUA`>(H)FcW+r![ELZoV67q5/\[4o465_Nt8PFbW:+[Hq<!A![&j]mgKi_=;$>kYA/Lu*t!rjIcMf+q7"JQs*=-4)_W69L'Fu,Q2R;KBLVA7d.6tircE]qV6C!`1uVk+[""\WD`,rF[m&FA^.S278%D><BgQY5%\bTuDH@')LuFA:<2;aB/:9nLAFMDM[AAZZ+Z8():MjM;l/Esgd'"crR+4f_N&9?0+W'b6rmZ<a)3!u)f1:_l`@WA_q]PJBITq)(ulLV:j:N3A'.ph9!F7U!Bqof](e-oB/!JtO1MPJ+1p@b+SqM9Kj"3"#IO]JpedUk>@4P@9is[#&#;UT"g\n`fCfKNbs]l:h2Q/[i"r1WX)?6Q!qI$j<FmpW0]K-k[`C9[RV3M*5=B%d<k7-0'GCcu4FATnX1O.)S[2/NhlT9QptDKbI?GR:jGb;#;pmR#HQS4V(ZU)uA4tm.V&>5*.4:Pq'Si*A'F<+e<I26%>?r6:"jd&R%G?,5JV%T20$1K:uY'@bbI9\VojG;gKo.s%'+S?k%ZabdWKG,]MEG1/d<s:?i<>AQ$4IGhC<LO`?BRd`!`$_sHSs;ECglA37\YTe\fL9"TE(o..i8Fad_/2;ca3j4&&fZq\tA`@qp`]P!Br6lYpVe&if@GNrjSL*=#4^Vb6=$GG%<K5`ShZi&'DT.4<QE6[>]C4d),KTX8_^(fjj8qf'L]M@YjO_8S"cLR'p,X4It]<BkS,tjRVOf7NL9%MT#]/`.ZPQAmq_b:aef4cpq6ph-YJD2-g*?WG"0N5rc0&!p5WPkR=.%30H276Q:)%<.P2^HCqA`XBT$cVAC,9TViVO%gqdL`93?OHKHP[#qnr2>rO#*@CY*>h`0)"HrDV#p2iY.HP`eq*#Q`!.\I1-7!h12blY)X$nB$$2a],F?k;-T,OA9;A4BDEp;Rh!LrREiF6eo5?F*;44fD_N=CL=45Yq]!IkiSp`\PP"lfO$E61),:ZQ,oR;ur44;gWLY[n605RsR.NF#68ptKgnEmTTH^?MT6QS:$J&R]sRdht=f!iUX5<e/m!@%@B*i2/\d"s0';an8h!nu4"lZg/@BE_F?]W4F<,R;uc^@X`fiLd+ufNYf*GamkXa40PGfhUeDAY=4%4t!'D-pMrc7?1(M">@;keRE[Am1g+WMB.6;jCUT(1EDP=e+Zp$p&Q/B;fo$8^CN"D^!e'HT9VZ=/B1M)E[d-a<F9g;(8#B<hmAZ?00\V[Id0goQ;Gaas0a0,_LqTJXt!S0GJE2@JO(C7WQ).6L"keL4%:fK2.'Q23h9&8k6Qb?.`K>t*+#DUa-%"@VpX)h2bE(O;OpdkXa.fb$O"F<85a27QRP'AHY\'=<m9J!'['!1cYAa(HBNp=Z_,ZNWpq7J&-Au$r94`Dl$JmILkQ(3l0+&I#Ip:NCF"NZ=YWDE:8ijcQ+sB24aB13dCIXN?\8W6j_V<P&9\XI7kYnP4dbgmfBXH5o;>.5Z:?:;DThEpM5*0)!T::nE@)i`6Vc20!(D@ZDThf:*_Hp2#Qjo]2$$u@fTk*?;M)<`2EMH'b[12hf0..Z~>endstream
 endobj
 xref
 0 17
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000519 00000 n 
-0000000697 00000 n 
-0000000875 00000 n 
-0000001087 00000 n 
-0000001282 00000 n 
-0000001478 00000 n 
-0000001678 00000 n 
-0000001893 00000 n 
-0000002161 00000 n 
-0000002231 00000 n 
-0000002502 00000 n 
-0000002563 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000405 00000 n 
+0000000630 00000 n 
+0000000823 00000 n 
+0000001019 00000 n 
+0000001264 00000 n 
+0000001480 00000 n 
+0000001700 00000 n 
+0000001927 00000 n 
+0000002175 00000 n 
+0000013624 00000 n 
+0000013668 00000 n 
+0000013776 00000 n 
+0000013889 00000 n 
 trailer
 <<
-/ID 
-[<3ba740d349fe04d5e6dd901ad97658e7><3ba740d349fe04d5e6dd901ad97658e7>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 14 0 R
-/Root 13 0 R
 /Size 17
+/Root 1 0 R
+/Info 16 0 R
+/ID [ <3ba740d349fe04d5e6dd901ad97658e7> <3ba740d349fe04d5e6dd901ad97658e7> ]
 >>
 startxref
-6592
+14196
 %%EOF
