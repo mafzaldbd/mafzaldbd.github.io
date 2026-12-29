@@ -215,10 +215,10 @@
           <li>The database sits in private subnets and accepts connections only from the web tier. Its password lives in Secrets Manager.</li>
           <li>GitHub Actions checks every pull request with format, validate, TFLint, a Trivy security scan, and a plan. It signs in to AWS through OIDC with a custom least-privilege read-only role, so no keys are stored.</li>
           <li>Applying is a separate manual workflow behind an approval gate, using a different IAM role that only that environment can assume.</li>
-          <li>A CloudFormation template for comparison with Terraform.</li>
+          <li>A CloudFormation template and an idempotent Ansible playbook, written to compare with Terraform and to practise configuration management.</li>
         </ul>
         <p class="links"><a href="https://github.com/mafzaldbd/terraform-aws-vpc-ec2">GitHub repository</a></p>
-        <p class="stack">Terraform, AWS (VPC, EC2, ALB, Auto Scaling, RDS, ECR, Secrets Manager, IAM), CloudFormation, GitHub Actions, TFLint, Trivy</p>
+        <p class="stack">Terraform, AWS (VPC, EC2, ALB, Auto Scaling, RDS, ECR, Secrets Manager, IAM), CloudFormation, Ansible, GitHub Actions, TFLint, Trivy</p>
       </div>
     </article>
 
@@ -257,7 +257,7 @@
         <li>Wrote runbooks and knowledge-base articles that reduced repeat incidents.</li>
       </ul>
     </div>
-    <p class="edu"><strong>Education:</strong> Bachelor of Computer Applications, MAHGU, 2024. Diploma in Computer Engineering, Jamia Millia Islamia, 2021.</p>
+    <p class="edu"><strong>Education:</strong> Bachelor of Computer Applications, MAHGU. Diploma in Computer Engineering, Jamia Millia Islamia.</p>
   </div>
 </section>
 
@@ -269,7 +269,7 @@
       <dt>Cloud</dt>
       <dd>AWS (EC2, S3, IAM, VPC, RDS, ECR, load balancing, Auto Scaling, Secrets Manager, CloudWatch), Azure (AZ-104)</dd>
       <dt>Infrastructure and delivery</dt>
-      <dd>Terraform, CloudFormation, GitHub Actions, Jenkins, Docker, Kubernetes (local), Helm, TFLint, Trivy</dd>
+      <dd>Terraform, CloudFormation, Ansible, GitHub Actions, Jenkins, Docker, Kubernetes (local), Helm, TFLint, Trivy</dd>
       <dt>Code and data</dt>
       <dd>Python, Bash, PowerShell, SQL, FastAPI, PostgreSQL, pytest</dd>
       <dt>Systems and monitoring</dt>
